@@ -93,3 +93,60 @@ button:disabled {
 ::-webkit-scrollbar-track {
   background: transparent;
 }
+
+
+/* =========================================
+   WealthOS Global Visual Polish
+   ========================================= */
+
+/* Custom text selection */
+
+::selection {
+  background-color: var(--app-primary);
+  color: var(--app-background);
+}
+
+/* Minimal scrollbar styling */
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--app-border) transparent;
+}
+
+/* Interactive cursor states */
+
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+/* Accessible keyboard navigation */
+
+:focus-visible {
+  outline: 2px solid var(--app-primary);
+  outline-offset: 3px;
+}
+
+/* Smooth scrolling */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

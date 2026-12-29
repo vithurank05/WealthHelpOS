@@ -4,11 +4,11 @@ import { useRef } from 'react'
 import {
   Menu,
   X,
-  Wallet,
 } from 'lucide-react'
 
 import { NavLink } from 'react-router-dom'
 
+import { BrandLogo } from '../ui/BrandLogo'
 import { navigation } from '../../constants/navigation'
 import { cn } from '../../utils/cn'
 
@@ -48,31 +48,15 @@ export function MobileNavigation() {
 
         <div className="flex h-full flex-col">
 
-          <div className="flex items-center justify-between border-b border-border p-5">
+          <div className="flex items-center justify-between gap-2 border-b border-border p-5">
 
-            <div className="flex items-center gap-3">
-
-              <div className="rounded-xl bg-primary/10 p-2">
-                <Wallet className="h-6 w-6 text-primary" />
-              </div>
-
-              <div>
-                <p className="text-lg font-bold tracking-tight">
-                  WealthOS
-                </p>
-
-                <p className="text-xs text-muted">
-                  Financial intelligence
-                </p>
-              </div>
-
-            </div>
+            <BrandLogo />
 
             <button
               type="button"
               onClick={closeMenu}
               aria-label="Close navigation menu"
-              className="rounded-lg p-2 text-muted transition-colors hover:bg-background hover:text-foreground"
+              className="shrink-0 rounded-lg p-2 text-muted transition-colors hover:bg-background hover:text-foreground"
             >
               <X className="h-5 w-5" />
             </button>

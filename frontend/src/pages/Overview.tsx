@@ -11,6 +11,7 @@ import { motion } from 'framer-motion'
 import { StatCard } from '../components/financial/StatCard'
 import { PortfolioChart } from '../components/charts/PortfolioChart'
 import { SpendingChart } from '../components/charts/SpendingChart'
+import { MarketWatchlist } from '../components/financial/MarketWatchlist'
 import { financialMetrics } from '../data/mockData'
 
 const metricIcons = [
@@ -67,8 +68,12 @@ export function Overview() {
 
       <div className="grid grid-cols-1 items-start gap-4 xl:grid-cols-3">
 
-        <div className="min-w-0 xl:col-span-2">
+        <div className="min-w-0 space-y-4 xl:col-span-2">
+
           <PortfolioChart />
+
+          <MarketWatchlist />
+
         </div>
 
         <SpendingChart />

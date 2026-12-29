@@ -12,6 +12,7 @@ import { StatCard } from '../components/financial/StatCard'
 import { PortfolioChart } from '../components/charts/PortfolioChart'
 import { SpendingChart } from '../components/charts/SpendingChart'
 import { MarketWatchlist } from '../components/financial/MarketWatchlist'
+import { RecentTransactions } from '../components/financial/RecentTransactions'
 import { financialMetrics } from '../data/mockData'
 
 const metricIcons = [
@@ -72,11 +73,17 @@ export function Overview() {
 
           <PortfolioChart />
 
-          <MarketWatchlist />
+          <RecentTransactions />
 
         </div>
 
-        <SpendingChart />
+        <div className="min-w-0 space-y-4">
+
+          <SpendingChart />
+
+          <MarketWatchlist />
+
+        </div>
 
       </div>
 

@@ -100,7 +100,7 @@ export function MobileNavigation() {
           <div className="border-t border-border p-5">
 
             <p className="text-xs font-medium text-muted">
-              WealthOS v0.1.0
+              WealthHelpOS v0.1.0
             </p>
 
             <p className="mt-1 text-xs text-muted">

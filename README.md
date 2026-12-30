@@ -1,9 +1,9 @@
 
-# WealthOS
+# WealthHelpOS
 
 ### Financial Intelligence Platform
 
-WealthOS is a financial intelligence platform designed to bring
+WealthHelpOS is a financial intelligence platform designed to bring
 personal finance management, investment analytics, portfolio
 simulation, and intelligent financial insights into a single
 modern application.
@@ -43,25 +43,25 @@ responsive design, accessibility, and data visualization.
 The default dark theme provides a modern financial dashboard
 with emerald accents, interactive charts, and financial metrics.
 
-![WealthOS Dark Dashboard](docs/screenshots/dashboard-dark.png)
+![WealthHelpOS Dark Dashboard](docs/screenshots/dashboard-dark.png)
 
 ### Light Mode
 
 The light theme provides the same functionality with a clean,
 professional, and accessible visual experience.
 
-![WealthOS Light Dashboard](docs/screenshots/dashboard-light.png)
+![WealthHelpOS Light Dashboard](docs/screenshots/dashboard-light.png)
 
 ### Mobile Experience
 
-WealthOS supports responsive layouts and mobile navigation,
+WealthHelpOS supports responsive layouts and mobile navigation,
 allowing users to access their financial dashboard across
 different screen sizes.
 
 <p align="center">
-  <img src="docs/screenshots/dashboard-mobile.png" width="300" alt="WealthOS Mobile Dashboard" />
+  <img src="docs/screenshots/dashboard-mobile.png" width="300" alt="WealthHelpOS Mobile Dashboard" />
   &nbsp;&nbsp;
-  <img src="docs/screenshots/mobile-navigation.png" width="300" alt="WealthOS Mobile Navigation" />
+  <img src="docs/screenshots/mobile-navigation.png" width="300" alt="WealthHelpOS Mobile Navigation" />
 </p>
 
 <p align="center">
@@ -72,7 +72,7 @@ different screen sizes.
 
 ## Project Overview
 
-WealthOS aims to simplify financial decision-making by providing
+WealthHelpOS aims to simplify financial decision-making by providing
 a centralized environment for monitoring financial activity,
 analyzing investments, tracking market performance, and
 exploring historical investment scenarios.
@@ -112,7 +112,7 @@ storage, and external integrations are planned for future phases.
 - Collapsible desktop sidebar
 - Responsive mobile navigation
 - Reusable UI components
-- Custom WealthOS branding and favicon
+- Custom WealthHelpOS branding and favicon
 - Keyboard-accessible navigation
 - Reduced-motion CSS support
 - Consistent financial data formatting
@@ -162,7 +162,7 @@ presentation, application state, financial data, reusable
 components, and utility functions.
 
 ```text
-WealthOS/
+WealthHelpOS/
 ├── docs/
 │   └── screenshots/
 │       ├── dashboard-dark.png
@@ -246,13 +246,13 @@ WealthOS/
 Clone the repository:
 
 ```bash
-git clone https://github.com/vithurank05/WealthOS.git
+git clone https://github.com/vithurank05/WealthHelpOS.git
 ```
 
 Navigate to the frontend:
 
 ```bash
-cd WealthOS/frontend
+cd WealthHelpOS/frontend
 ```
 
 Install dependencies:
@@ -347,7 +347,7 @@ npm run lint
 
 ## Financial Data Disclaimer
 
-WealthOS is an educational software engineering project.
+WealthHelpOS is an educational software engineering project.
 
 The current application uses fictional financial and market
 data for demonstration purposes. It does not execute real
@@ -368,7 +368,7 @@ Computer Science Student | Ontario Tech University
 ---
 
 <p align="center">
-  <strong>WealthOS</strong>
+  <strong>WealthHelpOS</strong>
   <br />
   Financial Intelligence Platform
 </p>

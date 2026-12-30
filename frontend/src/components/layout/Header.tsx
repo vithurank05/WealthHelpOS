@@ -15,7 +15,7 @@ export function Header() {
   const currentPage =
     navigation.find(
       (item) => item.path === location.pathname,
-    )?.label ?? 'WealthOS'
+    )?.label ?? 'WealthHelpOS'
 
   return (
     <header className="sticky top-0 z-20 flex h-20 items-center justify-between border-b border-border bg-surface px-6">

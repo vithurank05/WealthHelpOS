@@ -25,7 +25,7 @@ export const useThemeStore = create<ThemeState>()(
         })),
     }),
     {
-      name: 'wealthos-theme',
+      name: 'WealthHelpOS-theme',
     },
   ),
 )

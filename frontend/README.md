@@ -1,7 +1,7 @@
 
-# WealthOS Frontend
+# WealthHelpOS Frontend
 
-The frontend application for the WealthOS Financial
+The frontend application for the WealthHelpOS Financial
 Intelligence Platform.
 
 ## Stack
@@ -54,7 +54,7 @@ npm run lint
 
 ## Theme System
 
-WealthOS supports dark and light themes using CSS custom
+WealthHelpOS supports dark and light themes using CSS custom
 properties, Tailwind CSS, and persistent Zustand state.
 
 ## Data

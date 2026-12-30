@@ -18,10 +18,9 @@ export function BrandLogo({
         className,
       )}
     >
-
       <img
         src={`${import.meta.env.BASE_URL}favicon.svg`}
-        alt={collapsed ? 'WealthOS' : ''}
+        alt={collapsed ? 'WealthHelpOS' : ''}
         width={40}
         height={40}
         className="h-10 w-10 shrink-0"
@@ -30,18 +29,17 @@ export function BrandLogo({
       {!collapsed && (
         <div className="min-w-0">
 
-          <p className="text-xl font-bold tracking-tight">
-            Wealth
+          <p className="whitespace-nowrap text-base font-bold tracking-tight">
+            WealthHelp
             <span className="text-primary">OS</span>
           </p>
 
-          <p className="whitespace-nowrap text-[10px] font-medium uppercase tracking-wider text-muted">
+          <p className="whitespace-nowrap text-[9px] font-medium uppercase tracking-wider text-muted">
             Financial Intelligence
           </p>
 
         </div>
       )}
-
     </div>
   )
 }
